@@ -1,0 +1,18 @@
+tests/iam.tftest.hcl... [37min progress[0m
+[0m  run "no_overly_broad_iam_actions"... [32mpass[0m[0m
+  run "policy_is_read_only_and_scoped_to_prefix"... [32mpass[0m[0m
+  run "trust_policy_only_allows_ec2"... [32mpass[0m[0m
+  run "rejects_bad_prefix"... [32mpass[0m[0m
+tests/iam.tftest.hcl... [37mtearing down[0m
+[0mtests/iam.tftest.hcl... [32mpass[0m[0m
+tests/network.tftest.hcl... [37min progress[0m
+[0m  run "two_azs_with_public_and_private_subnets"... [32mpass[0m[0m
+  run "routing_and_placement_wiring"... [32mpass[0m[0m
+tests/network.tftest.hcl... [37mtearing down[0m
+[0mtests/network.tftest.hcl... [32mpass[0m[0m
+tests/security.tftest.hcl... [37min progress[0m
+[0m  run "no_public_database_ingress"... [32mpass[0m[0m
+tests/security.tftest.hcl... [37mtearing down[0m
+[0mtests/security.tftest.hcl... [32mpass[0m[0m
+
+[32mSuccess![0m[0m 7 passed, 0 failed.
